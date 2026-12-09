@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:49:15+00:00",
+  "updated_at": "2026-12-09T20:08:38+00:00",
   "author_openalex_id": "A5042578790",
   "papers_tracked": 8,
   "total_citations": 12,
@@ -100,8 +100,8 @@
       "type": "article",
       "is_oa": true,
       "oa_status": "hybrid",
-      "fwci": 0.8272,
-      "citation_norm_percentile": 0.65346931,
+      "fwci": 0.8212,
+      "citation_norm_percentile": 0.65142288,
       "topics": [
         "Green IT and Sustainability",
         "Energy Efficiency in Computing",
