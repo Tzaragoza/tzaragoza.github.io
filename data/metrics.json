@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-09T20:08:38+00:00",
+  "updated_at": "2026-12-10T22:05:43+00:00",
   "author_openalex_id": "A5042578790",
   "papers_tracked": 8,
-  "total_citations": 12,
+  "total_citations": 17,
   "citations_by_year": [
     {
       "year": 2022,
@@ -10,11 +10,11 @@
     },
     {
       "year": 2024,
-      "citations": 2
+      "citations": 3
     },
     {
       "year": 2025,
-      "citations": 10
+      "citations": 14
     },
     {
       "year": 2026,
@@ -93,15 +93,15 @@
       "title": "A systematic mapping study on software-based feedback for energy consumption",
       "year": 2025,
       "venue": "Renewable and Sustainable Energy Reviews",
-      "citations": 5,
+      "citations": 6,
       "doi": "10.1016/j.rser.2025.115889",
       "url": "https://doi.org/10.1016/j.rser.2025.115889",
       "hal_url": null,
       "type": "article",
       "is_oa": true,
       "oa_status": "hybrid",
-      "fwci": 0.8212,
-      "citation_norm_percentile": 0.65142288,
+      "fwci": 0.9837,
+      "citation_norm_percentile": 0.70146757,
       "topics": [
         "Green IT and Sustainability",
         "Energy Efficiency in Computing",
@@ -130,15 +130,15 @@
       "title": "Understanding and Influencing End-User Behavior in Software Energy Consumption",
       "year": 2025,
       "venue": "International Conference on Evaluation and Assessment in Software Engineering (EASE)",
-      "citations": 3,
+      "citations": 5,
       "doi": "10.1145/3756681.3756930",
       "url": "https://doi.org/10.1145/3756681.3756930",
       "hal_url": null,
       "type": "conference-paper",
       "is_oa": true,
       "oa_status": "hybrid",
-      "fwci": 3.5166,
-      "citation_norm_percentile": 0.91321207,
+      "fwci": 5.7674,
+      "citation_norm_percentile": 0.96269451,
       "topics": [
         "Green IT and Sustainability",
         "Energy Efficiency in Computing",
@@ -166,15 +166,15 @@
       "title": "A systematic mapping study on software approaches analyzing human behavior in energy efficiency",
       "year": 2025,
       "venue": "Energy Research & Social Science",
-      "citations": 2,
+      "citations": 3,
       "doi": "10.1016/j.erss.2025.103991",
       "url": "https://doi.org/10.1016/j.erss.2025.103991",
       "hal_url": null,
       "type": "article",
       "is_oa": true,
       "oa_status": "hybrid",
-      "fwci": 0.3309,
-      "citation_norm_percentile": 0.41873617,
+      "fwci": 0.4918,
+      "citation_norm_percentile": 0.51436096,
       "topics": [
         "Green IT and Sustainability",
         "Pro-Environmental Behavior and Attitudes",
@@ -202,15 +202,15 @@
       "title": "Studying the Impact of User Feedback on Software Energy Consumption",
       "year": 2024,
       "venue": "IEEE International Conference on Pervasive Computing and Communications Workshops (PerCom Workshops)",
-      "citations": 2,
+      "citations": 3,
       "doi": "10.1109/percomworkshops59983.2024.10503511",
       "url": "https://doi.org/10.1109/percomworkshops59983.2024.10503511",
       "hal_url": null,
       "type": "conference-paper",
       "is_oa": true,
       "oa_status": "green",
-      "fwci": 1.032,
-      "citation_norm_percentile": 0.66234399,
+      "fwci": 1.537,
+      "citation_norm_percentile": 0.77757143,
       "topics": [
         "Green IT and Sustainability",
         "Innovative Human-Technology Interaction",
