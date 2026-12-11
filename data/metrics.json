@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:05:43+00:00",
+  "updated_at": "2026-12-11T22:58:58+00:00",
   "author_openalex_id": "A5042578790",
   "papers_tracked": 8,
   "total_citations": 17,
@@ -100,8 +100,8 @@
       "type": "article",
       "is_oa": true,
       "oa_status": "hybrid",
-      "fwci": 0.9837,
-      "citation_norm_percentile": 0.70146757,
+      "fwci": 0.9778,
+      "citation_norm_percentile": 0.69965061,
       "topics": [
         "Green IT and Sustainability",
         "Energy Efficiency in Computing",
@@ -173,8 +173,8 @@
       "type": "article",
       "is_oa": true,
       "oa_status": "hybrid",
-      "fwci": 0.4918,
-      "citation_norm_percentile": 0.51436096,
+      "fwci": 0.4889,
+      "citation_norm_percentile": 0.51119554,
       "topics": [
         "Green IT and Sustainability",
         "Pro-Environmental Behavior and Attitudes",
