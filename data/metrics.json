@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:16:51+00:00",
+  "updated_at": "2026-12-24T13:26:24+00:00",
   "author_openalex_id": "A5042578790",
   "papers_tracked": 8,
   "total_citations": 17,
@@ -26,7 +26,7 @@
       "id": "W7167840122",
       "title": "Adaptive Software Energy Feedback for Long-Term User Engagement",
       "year": 2026,
-      "venue": "Lecture notes in computer science",
+      "venue": "Lecture Notes in Computer Science",
       "citations": 0,
       "doi": "10.1007/978-3-032-30699-9_1",
       "url": "https://doi.org/10.1007/978-3-032-30699-9_1",
@@ -137,8 +137,8 @@
       "type": "conference-paper",
       "is_oa": true,
       "oa_status": "hybrid",
-      "fwci": 5.4668,
-      "citation_norm_percentile": 0.96020749,
+      "fwci": 5.395,
+      "citation_norm_percentile": 0.95966468,
       "topics": [
         "Green IT and Sustainability",
         "Energy Efficiency in Computing",
