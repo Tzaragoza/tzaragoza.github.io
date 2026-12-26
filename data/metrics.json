@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:15:13+00:00",
+  "updated_at": "2026-12-26T12:36:35+00:00",
   "author_openalex_id": "A5042578790",
   "papers_tracked": 8,
   "total_citations": 17,
@@ -209,8 +209,8 @@
       "type": "conference-paper",
       "is_oa": true,
       "oa_status": "green",
-      "fwci": 1.4869,
-      "citation_norm_percentile": 0.77072712,
+      "fwci": 1.4709,
+      "citation_norm_percentile": 0.76827594,
       "topics": [
         "Green IT and Sustainability",
         "Innovative Human-Technology Interaction",
